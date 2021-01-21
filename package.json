@@ -3,8 +3,8 @@
   "version": "1.1.0",
   "description": "React VideoCall App",
   "scripts": {
-    "build": "cd client && webpack --config webpack-prod.config.js",
-    "start": "node server/index.js",
+    "build": "node init && cd client && webpack --config webpack-prod.config.js",
+    "start": "node init && node server/index.js",
     "watch:client": "webpack serve --config client/webpack-dev.config.js",
     "watch:server": "nodemon server/index.js",
     "lint": "eslint --max-warnings 0 --ignore-path .gitignore ."
@@ -30,7 +30,7 @@
     "react": "17.0.1",
     "react-dom": "17.0.1",
     "sass-loader": "10.0.4",
-    "socket.io": "2.3.0",
+    "socket.io": "2.4.0",
     "socket.io-client": "2.3.1",
     "style-loader": "2.0.0",
     "terser-webpack-plugin": "5.0.3",

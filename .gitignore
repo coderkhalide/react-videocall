@@ -1,2 +1,4 @@
 client/dist/
 client/index.html
+config.bat
+node_modules
